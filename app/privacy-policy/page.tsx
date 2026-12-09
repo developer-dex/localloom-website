@@ -51,7 +51,7 @@ export default function PrivacyPolicyPage() {
               <li>Account credentials and profile information</li>
               <li>Communications you send to us or through our platform</li>
               <li>Location data (with your consent) to connect you with local tradies</li>
-              <li>Reviews and feedback you leave for service providers</li>
+              <li>Reviews and feedback you leave for tradies</li>
             </ul>
           </section>
 
