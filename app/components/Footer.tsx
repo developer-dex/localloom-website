@@ -8,6 +8,7 @@ import {
   contact,
   formattedAddress,
   product,
+  webApp,
 } from "../lib/company";
 
 const QUICK_LINKS = [
@@ -16,6 +17,8 @@ const QUICK_LINKS = [
   { label: "How It Works", href: "/#how-it-works" },
   { label: "FAQ", href: "/#faq" },
   { label: "Contact", href: "/contact" },
+  { label: "Web App", href: webApp.url },
+  { label: "Log in", href: webApp.signIn },
 ];
 
 const LEGAL_LINKS = [

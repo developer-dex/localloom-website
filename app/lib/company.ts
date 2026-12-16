@@ -91,3 +91,19 @@ export const OWNERSHIP_LINE = `${product.name} is a product of ${company.legalNa
 export const COPYRIGHT_YEAR = 2026;
 
 export const COPYRIGHT_LINE = `© ${COPYRIGHT_YEAR} ${company.legalName}. All Rights Reserved.`;
+
+/**
+ * The LocalLoom web application. Its root sends visitors to the right place:
+ * sign-in or onboarding when logged out, the provider dashboard or the home
+ * feed when logged in. Override at build time with NEXT_PUBLIC_WEB_APP_URL
+ * (for example once the app moves to its own subdomain).
+ */
+const WEB_APP_BASE = (
+  process.env.NEXT_PUBLIC_WEB_APP_URL ?? "https://d2mt0asbi23e7x.cloudfront.net"
+).replace(/\/+$/, "");
+
+export const webApp = {
+  url: `${WEB_APP_BASE}/`,
+  signIn: `${WEB_APP_BASE}/sign-in`,
+  browse: `${WEB_APP_BASE}/home`,
+} as const;

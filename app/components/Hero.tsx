@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FloatingRatingCard } from "./FloatingRatingCard";
 import { Header } from "./Header";
-import { company, product } from "../lib/company";
+import { company, product, webApp } from "../lib/company";
 
 export function Hero() {
   return (
@@ -71,6 +71,21 @@ export function Hero() {
           </div>
 
           <div className="flex flex-col gap-3">
+            {/* The web app is live today, so it is the main way in while the store apps are pending. */}
+            <div data-anim="hero-cta" className="flex flex-wrap items-center gap-3 sm:gap-4">
+              <a
+                href={webApp.browse}
+                className="rounded-full bg-[#171717] px-6 py-4 text-base font-semibold text-white transition-opacity hover:opacity-90"
+              >
+                Find a service provider
+              </a>
+              <a
+                href={webApp.url}
+                className="rounded-full border border-[#171717]/20 bg-white px-6 py-4 text-base font-semibold text-[#171717] transition-colors hover:border-[#171717]"
+              >
+                Use LocalLoom on the web →
+              </a>
+            </div>
             <div className="flex flex-wrap items-center gap-4 sm:gap-6">
               {/*
                 Rendered as static badges rather than links until the store
