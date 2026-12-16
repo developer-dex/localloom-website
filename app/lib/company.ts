@@ -99,7 +99,7 @@ export const COPYRIGHT_LINE = `© ${COPYRIGHT_YEAR} ${company.legalName}. All Ri
  * (for example once the app moves to its own subdomain).
  */
 const WEB_APP_BASE = (
-  process.env.NEXT_PUBLIC_WEB_APP_URL ?? "https://d2mt0asbi23e7x.cloudfront.net"
+  process.env.NEXT_PUBLIC_WEB_APP_URL ?? "https://web.localloom.com.au"
 ).replace(/\/+$/, "");
 
 export const webApp = {
